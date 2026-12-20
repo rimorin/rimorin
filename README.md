@@ -1,84 +1,65 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&text=John%20Eric%20Rimorin%20Kwan&fontSize=36&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Cloud%20Architect&descAlignY=55&animation=twinkling" />
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack+Developer;Cloud+Architect;Open+Source+Enthusiast;Building+scalable+apps;Always+learning+something+new&font=Fira+Code&center=true&width=700&height=45&color=7AA2F7&vCenter=true&pause=1000&size=24" alt="Typing SVG" />
-</div>
-
-<div align="center">
-  <a href="https://linkedin.com/in/john-eric-6ab39221/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:rimorin@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://rimorin.com"><img alt="Website" src="https://img.shields.io/badge/Website-111827?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-</div>
-
-## About Me
-
-I'm John Eric Rimorin Kwan — a senior full-stack developer and cloud architect focused on building resilient web and mobile products with clean developer experience and long-term scalability in mind. I enjoy turning complex business problems into dependable platforms, from polished frontends to distributed backends and cloud-native infrastructure. My work spans modern JavaScript/TypeScript stacks, backend systems, and multi-cloud delivery across AWS, Azure, and GCP. I'm also a strong believer in open source, continuous learning, and shipping software that stays maintainable as it grows.
-
-## 🔭 What I'm Working On
-
-- Building and evolving **[ministry-mapper-v2](https://github.com/rimorin/ministry-mapper-v2)**
-- Supporting backend capabilities for **[ministry-mapper-be](https://github.com/rimorin/ministry-mapper-be)**
-- Designing scalable application architecture and developer-friendly deployment workflows
-
-## 🌱 Currently Exploring
-
-- Cloud-native patterns for high-scale applications
-- Better observability, CI/CD, and platform automation
-- Modern mobile and cross-platform product workflows
-
-## 🧰 Tech Stack
-
-**Languages**
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,go,java,swift" alt="Languages" />
-</div>
-
-**Frontend**
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,flutter" alt="Frontend" />
-</div>
-
-**Backend**
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,django,flask,spring" alt="Backend" />
-</div>
-
-**Cloud & DevOps**
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,firebase,docker,kubernetes,githubactions,git,linux" alt="Cloud and DevOps" />
-</div>
-
-**Databases**
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite,redis" alt="Databases" />
-</div>
-
-## 🚀 Featured Projects
+<img width="100%" alt="John Eric Rimorin Kwan, Full-Stack Developer and Cloud Architect" src="https://capsule-render.vercel.app/api?type=rounded&height=160&color=0:2563EB,100:7C3AED&fontColor=FFFFFF&text=John%20Eric%20Rimorin%20Kwan&fontSize=44&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Cloud%20Architect&descSize=24&descAlignY=64" />
 
 <div align="center">
 
-| Project | Description |
-|---------|-------------|
-| 🗺️ **[ministry-mapper-v2](https://github.com/rimorin/ministry-mapper-v2)** | Full-stack territory mapping web app — React + TypeScript + Firebase |
-| ⚙️ **[ministry-mapper-be](https://github.com/rimorin/ministry-mapper-be)** | Backend API service powering ministry-mapper — Node.js + NestJS |
+**I build software end to end and keep it running: the screen people tap, the API behind it, the database backups and the servers.**
+
+<a href="https://rimorin.com"><img alt="Website" src="https://img.shields.io/badge/rimorin.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://linkedin.com/in/john-eric-6ab39221/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:rimorin@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
-## 📊 GitHub Stats
+## Featured work
+
+### 🗺️ [Ministry Mapper](https://ministry-mapper.com)
+
+Territory management for door-to-door ministry. Share a map link, mark each home, and watch progress update live. I design, build and run the whole system: app, API, docs and infrastructure.
+
+<a href="https://ministry-mapper.com"><img width="100%" alt="Ministry Mapper map view: territories with progress rings over a street map" src="./assets/ministry-mapper.jpg" /></a>
+
+[![Release](https://img.shields.io/github/v/release/rimorin/ministry-mapper-v2?style=for-the-badge&label=release&color=7C3AED)](https://github.com/rimorin/ministry-mapper-v2/releases)
+[![Commits](https://img.shields.io/github/commit-activity/y/rimorin/ministry-mapper-v2?style=for-the-badge&label=commits&color=7C3AED)](https://github.com/rimorin/ministry-mapper-v2/commits)
+
+- **App** · [ministry-mapper-v2](https://github.com/rimorin/ministry-mapper-v2): React 19, TypeScript, Vite, PocketBase SDK
+- **API** · [ministry-mapper-be](https://github.com/rimorin/ministry-mapper-be): Go, PocketBase, SQLite
+- **Docs** · [doc.ministry-mapper.com](https://doc.ministry-mapper.com): MkDocs
+- **Ops** · [litestream](https://github.com/rimorin/ministry-mapper-litestream) and [analytics](https://github.com/rimorin/ministry-mapper-analytics): Docker, Litestream backups to Cloudflare R2, Umami
+
+<sub>v2 replaced the original <a href="https://github.com/rimorin/ministry-mapper">ministry-mapper</a>.</sub>
+
+### 🎤 [Teleprompter](https://github.com/rimorin/tk_teleprompter)
+
+A script that follows your voice, so you never lose your place. Paste your talk and speak: the line you are on stays at eye level, and the words you've said fade out.
+
+<a href="https://github.com/rimorin/tk_teleprompter"><img width="100%" alt="Teleprompter presenter view: the current line highlighted as the speaker talks" src="./assets/teleprompter.jpg" /></a>
+
+<sub>React · TypeScript · Deepgram speech recognition · PWA</sub>
+
+### 📮 [jw-qr](https://github.com/rimorin/jw-qr)
+
+Generates QR codes and letters for JW.org content. Running since 2022.
+
+<sub>Python · Flask · OpenAI · Pillow</sub>
+
+## What I build with
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=rimorin&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cvite%2Cgo%2Cpython%2Csqlite%2Cdocker%2Ccloudflare%2Caws%2Cgcp%2Cazure%2Cgithubactions&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cvite%2Cgo%2Cpython%2Csqlite%2Cdocker%2Ccloudflare%2Caws%2Cgcp%2Cazure%2Cgithubactions&theme=light" />
+    <img alt="TypeScript, React, Vite, Go, Python, SQLite, Docker, Cloudflare, AWS, GCP, Azure, GitHub Actions" src="https://skillicons.dev/icons?i=ts,react,vite,go,python,sqlite,docker,cloudflare,aws,gcp,azure,githubactions&theme=light" />
+  </picture>
+  <br />
+  <sub>Also: PocketBase · Flask · Litestream · OpenAI · Deepgram · Umami</sub>
 </div>
 
-## 👀 Profile Views
+## Activity
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=rimorin&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile views" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/streak-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/streak-light.svg" />
+    <img alt="GitHub contribution streak" src="./profile/streak-light.svg" />
+  </picture>
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient" />
